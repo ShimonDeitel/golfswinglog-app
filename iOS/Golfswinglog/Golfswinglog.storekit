@@ -1,0 +1,33 @@
+{
+  "identifier" : "Golfswinglog",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : { "_storeKitErrors" : [] },
+  "subscriptionGroups" : [
+    {
+      "id" : "golfswinglog_group",
+      "localizations" : [],
+      "name" : "Golfswinglog Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "1.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "golfswinglog_pro_monthly",
+          "introductoryOffer" : null,
+          "localizations" : [
+            { "description" : "Per-club accuracy trend charts over time", "displayName" : "Golfswinglog Pro", "locale" : "en_US" }
+          ],
+          "productID" : "com.shimondeitel.golfswinglog.pro.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Golfswinglog Pro Monthly",
+          "subscriptionGroupID" : "golfswinglog_group",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : { "major" : 3, "minor" : 0 }
+}
